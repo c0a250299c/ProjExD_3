@@ -152,7 +152,7 @@ class Score:
 
     def update(self,screen: pg.Surface):
         self.img = self.fonto.render(f"Score:{self.score}", 0,self.color) 
-        self.img 
+        #self.img Issues1 不要な行の削除 
         screen.blit(self.img, self.rct)
 
 class Explosion:
